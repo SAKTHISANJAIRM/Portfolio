@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthi Sanjai R M | Holographic 3D Software Engineer Portfolio</title>
+
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Professional 3D holographic portfolio of Sakthi Sanjai R M, a Software Engineer specializing in Java, Web Development, and QA Automation. Discover projects, experience, and certifications.">
+    <meta name="keywords"
+        content="Sakthi Sanjai, Software Engineer, Java Developer, QA Automation, Selenium, TestNG, Spring, React, Portfolio, 3D Portfolio">
+    <meta name="author" content="Sakthi Sanjai R M">
+
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Sakthi Sanjai R M | Holographic 3D Software Engineer Portfolio">
+    <meta property="og:description"
+        content="Explore my projects, experience, and technical skills in Java, React, and QA Automation with 3D interactions.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body class="theme-midnight">
+
+    <!-- Interactive Particle Background Canvas -->
+    <canvas id="bgParticles"></canvas>
+
+    <!-- Glowing Background blobs for premium glassmorphism -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-bracket">&lt;</span>Sakthi<span class="logo-highlight">Sanjai</span><span
+                    class="logo-bracket"> /&gt;</span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#terminal-section" class="nav-link">Terminal</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Timeline</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Customizer Dropdown -->
+                <div class="theme-dropdown">
+                    <button class="theme-btn" id="themeBtn" aria-label="Toggle Theme Palette">
+                        <i class="fa-solid fa-palette"></i>
+                    </button>
+                    <div class="theme-menu" id="themeMenu">
+                        <button class="theme-option active" data-theme="midnight" style="--accent: #6c5ce7;">
+                            <span class="theme-dot"></span> Midnight
+                        </button>
+                        <button class="theme-option" data-theme="emerald" style="--accent: #00b894;">
+                            <span class="theme-dot"></span> Emerald
+                        </button>
+                        <button class="theme-option" data-theme="nebula" style="--accent: #fd79a8;">
+                            <span class="theme-dot"></span> Nebula
+                        </button>
+                        <button class="theme-option" data-theme="cyber" style="--accent: #ffeaa7;">
+                            <span class="theme-dot"></span> Cyberpunk
+                        </button>
+                        <button class="theme-option" data-theme="light" style="--accent: #0984e3;">
+                            <span class="theme-dot"></span> Light
+                        </button>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn-cta-nav">Hire Me</a>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <!-- Scoped Decorative shards -->
+        <div class="shard shard-1 parallax-shard" data-depth="0.15"></div>
+        <div class="shard shard-2 parallax-shard" data-depth="-0.1"></div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-greeting">Hi, my name is</span>
+                <h1 class="hero-title">Sakthi Sanjai R M</h1>
+                <h2 class="hero-subtitle">I build <span class="typewriter" id="typewriter"></span></h2>
+                <p class="hero-description">
+                    A passionate computer science graduate and software developer. Specialize in designing clean web
+                    architectures, building scalable Java backends, and crafting robust automated testing frameworks.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Let's Connect</span> <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/sakthisanjairm" target="_blank" rel="noopener noreferrer"
+                        class="social-link" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sakthi-sanjai-r-m-7393432a1" target="_blank"
+                        rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:sakthisanjairm@gmail.com" class="social-link" title="Email">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <!-- Advanced 3D Hologram Picture Frame with Floating Layers -->
+                <div class="hologram-frame-3d card-3d">
+                    <div class="card-sheen"></div>
+                    <!-- Backplates -->
+                    <div class="frame-border border-primary"></div>
+                    <div class="frame-border border-accent"></div>
+                    <div class="frame-container">
+                        <img src="assets/photo.jpg" alt="Sakthi Sanjai R M" class="profile-img-3d">
+                        <div class="frame-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01. Discovery</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info card-glass card-3d">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content">
+                        <h3>Who is Sakthi Sanjai?</h3>
+                        <p>
+                            I am a Computer Science and Engineering graduate from VSB Engineering College. My journey in
+                            tech is driven by an intense curiosity to understand how software works
+                            under the hood, and how to build systems that scale and stand up to rigorous automated
+                            validation.
+                        </p>
+                        <p>
+                            During my time as a Programmer Analyst Trainee (QEA) at Cognizant and as a Student
+                            Intern at Brainery Spot Technology, I gained hands-on expertise building Java scripts,
+                            integrating database schemas, implementing Page Object Model (POM) architectures, and
+                            deploying Selenium testing pipelines.
+                        </p>
+
+                        <div class="quick-facts">
+                            <div class="fact-item">
+                                <span class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                                <div class="fact-details">
+                                    <span class="fact-title">Education</span>
+                                    <span class="fact-value">B.E in CSE (CGPA: 7.8)</span>
+                                </div>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-icon"><i class="fa-solid fa-briefcase"></i></span>
+                                <div class="fact-details">
+                                    <span class="fact-title">QA Experience</span>
+                                    <span class="fact-value">Selenium, TestNG, POM</span>
+                                </div>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div class="fact-details">
+                                    <span class="fact-title">Location</span>
+                                    <span class="fact-value">Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-metrics">
+                    <div class="metric-card card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="metric-number">2+</span>
+                            <span class="metric-label">Industry Internships</span>
+                        </div>
+                    </div>
+                    <div class="metric-card card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="metric-number">5</span>
+                            <span class="metric-label">Industry Certifications</span>
+                        </div>
+                    </div>
+                    <div class="metric-card card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="metric-number">10+</span>
+                            <span class="metric-label">Technologies Mastered</span>
+                        </div>
+                    </div>
+                    <div class="metric-card card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="metric-number">100%</span>
+                            <span class="metric-label">Growth-Mindset Driven</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retro Interactive Terminal Section -->
+    <section class="section terminal-section" id="terminal-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02. Sandbox</span>
+                <h2 class="section-title">Developer Terminal</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <p class="section-description">
+                Are you a command-line power user? Query my portfolio using the simulator below. Type <code
+                    class="terminal-inline-code">help</code> to list all commands.
+            </p>
+
+            <div class="terminal-wrapper card-glass card-3d">
+                <div class="card-sheen"></div>
+                <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">sakthisanjai@developer-console:~</div>
+                        <div class="terminal-actions">
+                            <button class="terminal-action-btn" id="terminalClearBtn" title="Clear Console"><i
+                                    class="fa-solid fa-trash-can"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="terminal-body" id="terminalBody">
+                        <div class="terminal-line text-system">
+                            Welcome to Sakthi Sanjai's Interactive Console [Version 1.0.0]
+                        </div>
+                        <div class="terminal-line text-system">
+                            Type <span class="highlight-cmd">help</span> for a list of available commands.
+                        </div>
+                        <div class="terminal-line text-system mb-3">
+                            ------------------------------------------------------------
+                        </div>
+                        <!-- Terminal History output goes here -->
+                    </div>
+
+                    <div class="terminal-input-line">
+                        <span class="terminal-prompt">sakthisanjai@portfolio:~$</span>
+                        <input type="text" id="terminalInput" autocomplete="off" spellcheck="false"
+                            placeholder="Type a command...">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <!-- Scoped Decorative shards -->
+        <div class="shard shard-3" style="top: 10%; left: -30px;"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03. Stack</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <p class="section-description">
+                I cultivate both depth in core systems development and breadth across automation and modern frameworks.
+            </p>
+
+            <div class="skills-container">
+                <!-- Skill Categories Navigation -->
+                <div class="skills-tabs">
+                    <button class="skills-tab active" data-filter="all">All Skills</button>
+                    <button class="skills-tab" data-filter="languages">Languages</button>
+                    <button class="skills-tab" data-filter="web">Web & Frontend</button>
+                    <button class="skills-tab" data-filter="backend">Backend & DB</button>
+                    <button class="skills-tab" data-filter="qa">Testing & Automation</button>
+                </div>
+
+                <!-- Unique 3D Isometric Holographic Skill Wall -->
+                <div class="skills-isometric-wrapper">
+                    <div class="skills-isometric-grid" id="skillsGrid">
+                        <!-- Languages -->
+                        <div class="skill-card card-glass card-3d" data-category="languages">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-java"><i class="fa-brands fa-java"></i></div>
+                                <span class="skill-name">Java</span>
+                                <span class="skill-level">Advanced / Core Dev</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="languages">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-js"><i class="fa-brands fa-js"></i></div>
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-level">Intermediate / ES6</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Web -->
+                        <div class="skill-card card-glass card-3d" data-category="web">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-react"><i class="fa-brands fa-react"></i></div>
+                                <span class="skill-name">ReactJS</span>
+                                <span class="skill-level">Intermediate / SPAs</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="web">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-html"><i class="fa-brands fa-html5"></i></div>
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-level">Advanced / Semantic</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="web">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-css"><i class="fa-brands fa-css3-alt"></i></div>
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-level">Advanced / Flexbox / Grid</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Backend & DB -->
+                        <div class="skill-card card-glass card-3d" data-category="backend">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-spring"><i class="fa-solid fa-leaf"></i></div>
+                                <span class="skill-name">Spring Boot</span>
+                                <span class="skill-level">Intermediate / Core & Boot</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="backend">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-db"><i class="fa-solid fa-database"></i></div>
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-level">Advanced / Optimization</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="backend">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-plsql"><i class="fa-solid fa-table"></i></div>
+                                <span class="skill-name">PL/SQL</span>
+                                <span class="skill-level">Intermediate / Procs</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA & Automation -->
+                        <div class="skill-card card-glass card-3d" data-category="qa">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-selenium"><i class="fa-solid fa-flask-vial"></i></div>
+                                <span class="skill-name">Selenium</span>
+                                <span class="skill-level">Advanced / POM Architecture</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="qa">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-testng"><i class="fa-solid fa-vial-circle-check"></i></div>
+                                <span class="skill-name">TestNG / JUnit</span>
+                                <span class="skill-level">Advanced / Assertions</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-card card-glass card-3d" data-category="qa">
+                            <div class="card-sheen"></div>
+                            <div class="depth-content">
+                                <div class="skill-icon text-git"><i class="fa-brands fa-git-alt"></i></div>
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-level">Advanced / Versioning</span>
+                                <div class="skill-progress-bar">
+                                    <div class="progress-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04. Works</span>
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Projects Filter Menu -->
+            <div class="projects-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web-app">Web Apps</button>
+                <button class="filter-btn" data-filter="qa-automation">QA Automation</button>
+                <button class="filter-btn" data-filter="full-stack">Java & Spring</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+
+                <!-- Project 1: Type-X -->
+                <div class="project-card card-glass card-3d" data-category="web-app">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-img-wrapper">
+                            <img src="https://miro.medium.com/v2/resize:fit:1400/1*1oTDnw0B32cdT0J1fBmKWg.gif"
+                                alt="Type-X Speed Game" class="project-img">
+                            <div class="project-badges">
+                                <span class="project-badge">HTML/CSS</span>
+                                <span class="project-badge">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Type-X Speed Game</h3>
+                            <p class="project-desc">
+                                A real-time typing speed test dashboard calculating Words Per Minute (WPM) and key
+                                accuracy dynamically. Features minimalist typography and smooth input tracking.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/sakthisanjairm/Type--X" target="_blank"
+                                    rel="noopener noreferrer" class="project-link-btn" title="View Source Code">
+                                    <i class="fa-brands fa-github"></i> Source
+                                </a>
+                                <a href="https://sakthisanjairm.github.io/Type--X/" target="_blank"
+                                    rel="noopener noreferrer" class="project-link-btn primary" title="View Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Automated Testing Suite -->
+                <div class="project-card card-glass card-3d" data-category="qa-automation">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                                alt="Automated Web Testing Suite" class="project-img">
+                            <div class="project-badges">
+                                <span class="project-badge">Java</span>
+                                <span class="project-badge">Selenium</span>
+                                <span class="project-badge">TestNG</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Automated Web Testing Suite</h3>
+                            <p class="project-desc">
+                                Enterprise-level test automation framework built using Page Object Model (POM).
+                                Automates UI interactions, catches assertion issues, captures failures via screenshots,
+                                and renders HTML summaries.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/sakthisanjairm" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn" title="View Source Code">
+                                    <i class="fa-brands fa-github"></i> Source
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Space Mission Platform -->
+                <div class="project-card card-glass card-3d" data-category="full-stack">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                                alt="Space Mission Learning Portal" class="project-img">
+                            <div class="project-badges">
+                                <span class="project-badge">Spring Boot</span>
+                                <span class="project-badge">MySQL</span>
+                                <span class="project-badge">Algorithms</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Smart India Hackathon: Mission Portal</h3>
+                            <p class="project-desc">
+                                Contributed logic structures for the Student Space Mission Learning platform. Designed
+                                and optimized algorithm pathways to customize student learning trajectories dynamically
+                                based on score thresholds.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/sakthisanjairm" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn" title="View Project Information">
+                                    <i class="fa-solid fa-circle-info"></i> Info
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: AI Renewable Energy Dashboard -->
+                <div class="project-card card-glass card-3d" data-category="web-app">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                                alt="AI Renewable Energy Dashboard" class="project-img">
+                            <div class="project-badges">
+                                <span class="project-badge">React</span>
+                                <span class="project-badge">Chart.js</span>
+                                <span class="project-badge">AI Models</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">AI-Integrated Renewable Energy</h3>
+                            <p class="project-desc">
+                                A visualization dashboard built to support paper presentations. Evaluates efficiency
+                                parameters, models clean energy models dynamically, and tracks grid workloads using
+                                modular canvas diagrams.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/sakthisanjairm" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn" title="View Source Code">
+                                    <i class="fa-brands fa-github"></i> Source
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Vertical Timeline -->
+    <section class="section timeline-section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05. Timeline</span>
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line-main"></div>
+
+                <!-- Timeline item 1: Cognizant -->
+                <div class="timeline-item timeline-left animate-on-scroll">
+                    <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="timeline-content card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="timeline-date">03/2026 – 07/2026</span>
+                            <h3 class="timeline-title">Programmer Analyst Trainee (QEA)</h3>
+                            <h4 class="timeline-subtitle">Cognizant | Pune</h4>
+                            <ul class="timeline-bullets">
+                                <li>Developed automated test scripts using Java, Selenium WebDriver, and TestNG.</li>
+                                <li>Applied Page Object Model (POM) architecture and handled dynamic web elements using
+                                    Explicit Waits.</li>
+                                <li>Integrated TestNG assertions, captured failure screenshots, and generated detailed
+                                    defect reports.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 2: College -->
+                <div class="timeline-item timeline-right animate-on-scroll">
+                    <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-content card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="timeline-date">2022 - 2026</span>
+                            <h3 class="timeline-title">B.E. in Computer Science & Engineering</h3>
+                            <h4 class="timeline-subtitle">VSB Engineering College</h4>
+                            <p class="timeline-text">
+                                Graduated with a CGPA of **7.5/10**. Specialized in Software Architectures, Relational
+                                Databases, Operating Systems, and Advanced Java Programming.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 3: Brainery Spot Technology -->
+                <div class="timeline-item timeline-left animate-on-scroll">
+                    <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="timeline-content card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="timeline-date">06/2024 – 07/2024</span>
+                            <h3 class="timeline-title">Student Intern</h3>
+                            <h4 class="timeline-subtitle">Brainery Spot Technology | Coimbatore</h4>
+                            <ul class="timeline-bullets">
+                                <li>Collaborated with a small development team using Java frameworks to identify and fix
+                                    bugs, enhancing overall app performance.</li>
+                                <li>Learned to work in an Agile-like environment, improving time management and team
+                                    coordination skills.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 4: School XII -->
+                <div class="timeline-item timeline-right animate-on-scroll">
+                    <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                    <div class="timeline-content card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <span class="timeline-date">2022</span>
+                            <h3 class="timeline-title">Class XII Secondary Education</h3>
+                            <h4 class="timeline-subtitle">Silver Jubilee Matric Hr Sec School</h4>
+                            <p class="timeline-text">
+                                Completed Board Examinations scoring **78.3%** in the Physics, Chemistry, and
+                                Mathematics track.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications Carousel -->
+    <section class="section achievements-section" id="achievements">
+        <!-- Scoped Decorative shards -->
+        <div class="shard shard-4" style="bottom: 15%; right: -20px;"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06. Recognition</span>
+                <h2 class="section-title">Certifications & Accolades</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Certification Badges & Slide grid -->
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+
+                    <!-- Item 1: AWS Architecting -->
+                    <div class="carousel-item card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-aws"><i class="fa-brands fa-aws"></i></div>
+                            <h3 class="achievement-title">Cloud Architecting</h3>
+                            <span class="achievement-issuer">AWS Academy</span>
+                            <p class="achievement-desc">
+                                Core expertise in structural architecture, VPC configuration, cloud computing paradigms,
+                                serverless functions, EC2 deployment pipelines, and access management.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Smart India Hackathon -->
+                    <div class="carousel-item card-glass highlight-card card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-gold"><i class="fa-solid fa-trophy"></i></div>
+                            <h3 class="achievement-title">Smart India Hackathon</h3>
+                            <span class="achievement-issuer">Government of India (2024)</span>
+                            <p class="achievement-desc">
+                                Contributed algorithm paths and interface components to the Student Space Mission
+                                Learning portal, securing top positions in local evaluation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Java Cert -->
+                    <div class="carousel-item card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-java"><i class="fa-brands fa-java"></i></div>
+                            <h3 class="achievement-title">Java Certification</h3>
+                            <span class="achievement-issuer">Infosys SpringBoard</span>
+                            <p class="achievement-desc">
+                                Advanced competency covering collections, threads, multi-threading, object
+                                relationships, design patterns, streams, and database connectivity.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: React Bootcamp -->
+                    <div class="carousel-item card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-react"><i class="fa-brands fa-react"></i></div>
+                            <h3 class="achievement-title">React.js Bootcamp</h3>
+                            <span class="achievement-issuer">LetsUpgrade</span>
+                            <p class="achievement-desc">
+                                Hands-on certification for front-end architecture, states, virtual DOM manipulations,
+                                component lifecycles, and asynchronous calls.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: AWS Cloud Operations -->
+                    <div class="carousel-item card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-aws"><i class="fa-solid fa-cloud"></i></div>
+                            <h3 class="achievement-title">Cloud Operations</h3>
+                            <span class="achievement-issuer">AWS Academy</span>
+                            <p class="achievement-desc">
+                                Focuses on provisioning resources, billing, compliance auditing, system tuning,
+                                auto-scaling mechanisms, and cloud security frameworks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: DBMS Cert -->
+                    <div class="carousel-item card-glass card-3d">
+                        <div class="card-sheen"></div>
+                        <div class="depth-content">
+                            <div class="achievement-icon text-db"><i class="fa-solid fa-database"></i></div>
+                            <h3 class="achievement-title">DBMS Certification</h3>
+                            <span class="achievement-issuer">Infosys SpringBoard</span>
+                            <p class="achievement-desc">
+                                Rigorous validation in database modeling, normalized relationships, structured query
+                                language constructs, indices, transactions, and tables.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn" id="carouselPrev" aria-label="Previous Slides">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next-btn" id="carouselNext" aria-label="Next Slides">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="carousel-dots" id="carouselDots">
+                    <!-- Dots generated in JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Resume Downloader Section -->
+    <section class="section resume-section" id="interactive-resume">
+        <div class="container">
+            <div class="resume-glass-wrapper card-glass card-3d">
+                <div class="card-sheen"></div>
+                <div class="depth-content"
+                    style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; width: 100%; align-items: center;">
+                    <div class="resume-promo-content">
+                        <span class="promo-tag">Ready to Print?</span>
+                        <h2>Download Interactive CV</h2>
+                        <p>
+                            Need a structured PDF copy of my professional credentials? Tap the button below to download
+                            my latest resume.
+                        </p>
+                        <a href="assets/resume.pdf" download="Sakthi_Sanjai_Resume.pdf" class="btn btn-primary"
+                            id="downloadResumeBtn">
+                            <i class="fa-solid fa-file-pdf"></i> <span>Download Resume PDF</span>
+                        </a>
+                    </div>
+                    <div class="resume-preview-panel">
+                        <!-- Miniature preview layout of resume -->
+                        <div class="mini-resume">
+                            <div class="mini-header"></div>
+                            <div class="mini-body">
+                                <div class="mini-sidebar">
+                                    <div class="mini-line w80"></div>
+                                    <div class="mini-line w60"></div>
+                                    <div class="mini-line w70"></div>
+                                </div>
+                                <div class="mini-main">
+                                    <div class="mini-line w100"></div>
+                                    <div class="mini-line w90"></div>
+                                    <div class="mini-line w100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">07. Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Panel -->
+                <div class="contact-info-panel card-glass card-3d animate-on-scroll">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content" style="display: flex; flex-direction: column; height: 100%;">
+                        <h3>Contact Information</h3>
+                        <p>
+                            Feel free to drop a message! I'm currently looking for software development or testing roles
+                            and am always open to discussing new projects, technical ideas, or collaborations.
+                        </p>
+
+                        <div class="contact-links-list">
+                            <a href="mailto:sakthisanjairm@gmail.com" class="contact-detail-item">
+                                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <span class="contact-text">sakthisanjairm@gmail.com</span>
+                            </a>
+                            <a href="tel:+9894970433" class="contact-detail-item">
+                                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                                <span class="contact-text">+91 9894970433</span>
+                            </a>
+                            <div class="contact-detail-item">
+                                <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <span class="contact-text">Mayiladuthurai, Tamil Nadu, India</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-prompt">
+                            <h4>Find me on social media</h4>
+                            <div class="social-icons-row">
+                                <a href="https://github.com/sakthisanjairm" target="_blank" rel="noopener noreferrer"><i
+                                        class="fa-brands fa-github"></i></a>
+                                <a href="https://www.linkedin.com/in/sakthi-sanjai-r-m-7393432a1" target="_blank"
+                                    rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Panel -->
+                <div class="contact-form-panel card-glass card-3d animate-on-scroll">
+                    <div class="card-sheen"></div>
+                    <div class="depth-content">
+                        <form id="portfolioContactForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="formName">Full Name</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-user"></i>
+                                        <input type="text" id="formName" required placeholder="John Doe">
+                                    </div>
+                                    <span class="error-msg" id="nameError">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="formEmail">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-envelope"></i>
+                                        <input type="email" id="formEmail" required placeholder="john@example.com">
+                                    </div>
+                                    <span class="error-msg" id="emailError">Enter a valid email address</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formSubject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-bookmark"></i>
+                                    <input type="text" id="formSubject" required placeholder="Job Opportunity / Collab">
+                                </div>
+                                <span class="error-msg" id="subjectError">Subject is required</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formMessage">Message</label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fa-regular fa-comment-dots"></i>
+                                    <textarea id="formMessage" rows="5" required
+                                        placeholder="Write your message here..."></textarea>
+                                </div>
+                                <span class="error-msg" id="messageError">Message cannot be empty</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100" id="formSubmitBtn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">&copy; <span id="currentYear">2026</span> Sakthi Sanjai R M. All Rights Reserved.
+                </p>
+                <p class="design-credit">Designed & Engineered with <i class="fa-solid fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification System -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- External Script -->
+    <script src="index.js"></script>
+</body>
+
+</html>
